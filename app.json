@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "CarTify",
+    "slug": "CarTify-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0b1020",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1020"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.CarTify.mobile"
+    },
+    "android": {
+      "package": "com.CarTify.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#0b1020",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CarTify needs access to your photos so you can add product pictures."
+        }
+      ],
+      "expo-secure-store",
+      "expo-image"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "22b1a9ed-2148-4006-97a1-df3c8943541c"
+      }
+    }
+  }
+}
